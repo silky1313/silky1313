@@ -1,7 +1,5 @@
 # Hey! Nice to see you.
 
-> Write by Grok 4.7. This profile README was written by AI.
-
 I am a software engineer from China. I am interested in distributed systems, data structures, and AI agents.
 
 
